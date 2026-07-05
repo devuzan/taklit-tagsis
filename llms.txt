@@ -3,7 +3,7 @@
 > Tarım ve Orman Bakanlığı'nın kamuoyuna duyurduğu gıda güvenliği listelerini
 > (taklit/tağşiş yapılan ürünler ve sağlığı tehlikeye düşürecek gıdalar)
 > tek uygulamada sunan ücretsiz, reklamsız iOS ve Android uygulaması.
-> Türkçe. Yayıncı: Yusuf Uzan (yaysoftltd@gmail.com).
+> Türkçe. Yayıncı: Yusuf Uzan (tagsisapp@gmail.com).
 
 Uygulama ne yapar:
 - Bakanlığın üç resmi listesini düzenli eşitler ve aranabilir hale getirir:
