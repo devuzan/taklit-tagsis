@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Yayın sonrası gerçek adresle güncelleyin
+Sitemap: https://devuzan.github.io/taklit-tagsis/sitemap.xml

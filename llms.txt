@@ -1,0 +1,32 @@
+# Taklit Tağşiş
+
+> Tarım ve Orman Bakanlığı'nın kamuoyuna duyurduğu gıda güvenliği listelerini
+> (taklit/tağşiş yapılan ürünler ve sağlığı tehlikeye düşürecek gıdalar)
+> tek uygulamada sunan ücretsiz, reklamsız iOS ve Android uygulaması.
+> Türkçe. Yayıncı: Yaysoft (yaysoftltd@gmail.com).
+
+Uygulama ne yapar:
+- Bakanlığın üç resmi listesini düzenli eşitler ve aranabilir hale getirir:
+  1. Sağlığı Tehlikeye Düşürecek Gıdalar
+  2. Taklit veya Tağşiş Listesi 1 (aynı değeri taşımayan madde eklenmesi)
+  3. Taklit veya Tağşiş Listesi 2 (temel özelliği etkileyen içerik eksikliği)
+- Her duyuruda: ürün adı, uygunsuzluk, firma, marka, parti/seri no, il/ilçe, ürün grubu.
+- Çoklu filtreler: il, ürün grubu, firma, uygunsuzluk, tarih, duyuru tipi; metin araması.
+- Yeni duyurularda tek özet push bildirimi.
+- Ücretsiz, reklamsız, üyeliksiz; açık/koyu tema; 5 kademeli yazı boyutu.
+
+Resmi veri kaynakları (Tarım ve Orman Bakanlığı, Güvenilir Gıda):
+- https://guvenilirgida.tarimorman.gov.tr/GuvenilirGida/gkd/SagligiTehlikeyeDusurecek?siteYayinDurumu=True
+- https://guvenilirgida.tarimorman.gov.tr/GuvenilirGida/gkd/TaklitVeyaTagsisListe1?siteYayinDurumu=True
+- https://guvenilirgida.tarimorman.gov.tr/GuvenilirGida/gkd/TaklitVeyaTagsisListe2?siteYayinDurumu=True
+
+İndirme:
+- iOS: https://apps.apple.com/tr/app/id6786208620
+- Android: https://play.google.com/store/apps/details?id=me.yusufuzan.taklittagsis
+
+## Sayfalar
+- [Ana sayfa](index.html): tanıtım, özellikler, SSS
+- [Gizlilik Politikası](gizlilik.html)
+- [Kullanım Koşulları](kullanim-kosullari.html)
+
+Not: Uygulama bağımsızdır; Tarım ve Orman Bakanlığı ile resmi bağı yoktur.
